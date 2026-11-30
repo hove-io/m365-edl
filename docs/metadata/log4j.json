@@ -40,8 +40,8 @@
       "url": "https://unit42.paloaltonetworks.com/apache-log4j-vulnerability-cve-2021-44228/"
     }
   ],
-  "generatedAt": "2026-11-23T04:23:30Z",
-  "generated_at": "2026-11-23T04:23:30Z",
+  "generatedAt": "2026-11-30T04:23:42Z",
+  "generated_at": "2026-11-30T04:23:42Z",
   "indicators": {
     "domains": [
       {
@@ -324,8 +324,8 @@
           "value": "transfer.sh"
         }
       ],
-      "retrievedAt": "2026-11-23T04:23:30Z",
-      "retrieved_at": "2026-11-23T04:23:30Z",
+      "retrievedAt": "2026-11-30T04:23:42Z",
+      "retrieved_at": "2026-11-30T04:23:42Z",
       "sha256": "3ff8023c310cf7daeb5451dca9cb0666952a6ed5ddcdfe0dbad645ff90c30f1c",
       "status": "retrieved-and-validated",
       "transport": "HTTPS with certificate validation",
@@ -359,15 +359,15 @@
       "referenceUrl": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-174a",
       "reference_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-174a",
       "rejected": [],
-      "retrievedAt": "2026-11-23T04:23:30Z",
-      "retrieved_at": "2026-11-23T04:23:30Z",
+      "retrievedAt": "2026-11-30T04:23:42Z",
+      "retrieved_at": "2026-11-30T04:23:42Z",
       "sha256": "b92ae55f1e0efff75228b2a3ff11100da9dccaad0cd8e550448ae327d54cae3b",
       "status": "retrieved-and-validated",
       "transport": "HTTPS with certificate validation",
       "url": "https://www.cisa.gov/sites/default/files/publications/AA22-174A.stix.xml"
     },
     {
-      "bytes": 292673,
+      "bytes": 292028,
       "counts": {
         "acceptedUniqueDomains": 1,
         "acceptedUniqueIPv4": 6,
@@ -399,9 +399,9 @@
       "referenceUrl": "https://unit42.paloaltonetworks.com/apache-log4j-vulnerability-cve-2021-44228/",
       "reference_url": "https://unit42.paloaltonetworks.com/apache-log4j-vulnerability-cve-2021-44228/",
       "rejected": [],
-      "retrievedAt": "2026-11-23T04:23:30Z",
-      "retrieved_at": "2026-11-23T04:23:30Z",
-      "sha256": "d6d1c321043e3c81ddc3751d1e274d00f3f9b828aa4369688b68f5dde10ff889",
+      "retrievedAt": "2026-11-30T04:23:42Z",
+      "retrieved_at": "2026-11-30T04:23:42Z",
+      "sha256": "34c4b63e14a792df9d7a83134eea1400f24f3e8660572ac32b904c8204a6efc3",
       "status": "retrieved-and-validated",
       "transport": "HTTPS with certificate validation",
       "url": "https://unit42.paloaltonetworks.com/apache-log4j-vulnerability-cve-2021-44228/"
