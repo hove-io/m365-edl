@@ -1,6 +1,6 @@
 {
   "crossChecks": {
-    "allOfficialUniqueIpNetworks": 1322,
+    "allOfficialUniqueIpNetworks": 1324,
     "jsonEqualsPlaintext": true,
     "outputEqualsJsonConnectorIpv4Selection": true,
     "visiblePageConnectorSectionValidated": true,
@@ -12,12 +12,12 @@
     "invalidOrNonPublicNetworkRejected": true,
     "maximumCountVariation": "50%"
   },
-  "generatedAt": "2026-12-01T05:50:03Z",
+  "generatedAt": "2026-12-02T05:49:45Z",
   "output": {
-    "entries": 1091,
+    "entries": 1093,
     "file": "zscaler/zpa/zpa_ipv4.txt",
     "ipVersion": 4,
-    "sha256": "b4018c1883c4a1d76c4b22ffaef0caa81541753b77313e99004edc7d113a27f2",
+    "sha256": "a0f550f79b9c9485418b21929c541dad404c021890bff9f7f90e1bc011528037",
     "type": "Palo Alto IP List"
   },
   "schemaVersion": 1,
@@ -28,7 +28,7 @@
     "excludedValidIPv6Entries": 224,
     "port": 443,
     "protocol": "TCP/UDP",
-    "rawEntries": 1319,
+    "rawEntries": 1321,
     "requiredDomain": "*.private.zscaler.com",
     "selectedRows": 46,
     "source": "Connector, Private Service Edge, Zscaler Client Connector"
@@ -40,9 +40,9 @@
     "pageData": "https://config.zscaler.com/api/getpagedata/private.zscaler.com/all/zpa?site=config.zscaler.com",
     "plaintext": "https://config.zscaler.com/api/private.zscaler.com/zpa/plaintext",
     "sha256": {
-      "json": "5d3393f69773ef3bc09d12ee9ca4cd910b9d609d76fb57a55b844d4337a4eb7c",
+      "json": "22f0242e9684f96cac0ab108caf94cd0378ac00141adb29cad1f02fcaf546165",
       "pageData": "ea1857bce47b0ea547b1847a90c1047b6b408e4a970664d636a4eb25bcaf24d7",
-      "plaintext": "7ce289287fc049610a9d8154fe8cd4e6b567c14bae156982ef95b4e39ff37141"
+      "plaintext": "37b959c8d1574ac4a798d234404d79c599841b630278b835bc2eefd592ad1b2d"
     }
   }
 }
