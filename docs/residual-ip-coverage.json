@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:43:16.858292Z",
+  "generatedAt": "2026-12-15T03:46:00.479297Z",
   "policy": "Coverage is reported only from generated EDL content; unmatched IPs are never added to force coverage",
   "currentInternetOnlyAudit": {
     "ipCount": 6,
@@ -61,7 +61,7 @@
       "fqdn": "motd.ubuntu.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0",
@@ -73,7 +73,7 @@
       "officialFqdn": "motd.ubuntu.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -117,7 +117,7 @@
       "fqdn": "array511.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0",
@@ -129,7 +129,7 @@
       "officialFqdn": "array511.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -147,7 +147,7 @@
       "fqdn": "array804.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0",
@@ -159,7 +159,7 @@
       "officialFqdn": "array804.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -354,24 +354,33 @@
       "category": "COVERED_OFFICIAL",
       "confidence": "high",
       "covered": true,
-      "edl": "microsoft-defender-ipv4.txt",
-      "source": "Official Microsoft Defender endpoints and DNS",
-      "fqdn": "mobile.events.data.microsoft.com",
-      "cname_chain": [],
-      "first_seen": null,
-      "last_seen": null,
-      "observation_sources": [],
-      "source_documentation": "https://learn.microsoft.com/en-us/defender-endpoint/standard-device-connectivity-urls-commercial",
-      "officialSource": "https://learn.microsoft.com/en-us/defender-endpoint/standard-device-connectivity-urls-commercial",
-      "allEdls": [
-        "microsoft-defender-ipv4.txt",
-        "microsoft-intune-windows-ipv4.txt"
+      "edl": "microsoft-intune-windows-ipv4.txt",
+      "source": "Microsoft Intune consolidated IP Subnets and official FQDN DNS",
+      "fqdn": "us-v20.events.data.microsoft.com",
+      "cname_chain": [
+        "us-v20.events.data.trafficmanager.net",
+        "onedscolprdcus68.centralus.cloudapp.azure.com"
       ],
-      "targetEdl": "microsoft-defender-ipv4.txt",
-      "officialFqdn": "mobile.events.data.microsoft.com",
-      "cnameChain": [],
-      "firstSeen": null,
-      "lastSeen": null,
+      "first_seen": "2026-12-14T03:49:25.563938Z",
+      "last_seen": "2026-12-14T03:49:25.563938Z",
+      "observation_sources": [
+        "google-doh-ecs:82.64.0.0/0",
+        "google-doh-ecs:82.66.0.0/0"
+      ],
+      "source_documentation": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "officialSource": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "allFqdns": [
+        "us-v20.events.data.microsoft.com",
+        "v20.events.data.microsoft.com"
+      ],
+      "targetEdl": "microsoft-intune-windows-ipv4.txt",
+      "officialFqdn": "us-v20.events.data.microsoft.com",
+      "cnameChain": [
+        "us-v20.events.data.trafficmanager.net",
+        "onedscolprdcus68.centralus.cloudapp.azure.com"
+      ],
+      "firstSeen": "2026-12-14T03:49:25.563938Z",
+      "lastSeen": "2026-12-14T03:49:25.563938Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -419,25 +428,34 @@
       "paloSource": null,
       "owner": null,
       "suspectedService": null,
-      "verified": false,
-      "category": "INTENTIONALLY_UNCOVERED",
-      "confidence": "low",
-      "covered": false,
-      "edl": null,
-      "targetEdl": null,
-      "source": null,
-      "fqdn": null,
-      "officialFqdn": null,
-      "cname_chain": [],
-      "cnameChain": [],
-      "first_seen": null,
-      "firstSeen": null,
-      "last_seen": null,
-      "lastSeen": null,
-      "observation_sources": [],
-      "source_documentation": null,
-      "officialSource": null,
-      "reason": "No in-scope official source or current DNS A resolution maps this address to an authorized service"
+      "verified": true,
+      "category": "COVERED_OFFICIAL",
+      "confidence": "high",
+      "covered": true,
+      "edl": "microsoft-intune-windows-ipv4.txt",
+      "source": "Microsoft Intune consolidated IP Subnets and official FQDN DNS",
+      "fqdn": "mobile.events.data.microsoft.com",
+      "cname_chain": [
+        "mobile.events.data.trafficmanager.net",
+        "onedscolprdcus60.centralus.cloudapp.azure.com"
+      ],
+      "first_seen": "2026-12-15T03:46:00.479297Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
+      "observation_sources": [
+        "google-doh-ecs:82.64.0.0/0",
+        "google-doh-ecs:82.66.0.0/0"
+      ],
+      "source_documentation": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "officialSource": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "targetEdl": "microsoft-intune-windows-ipv4.txt",
+      "officialFqdn": "mobile.events.data.microsoft.com",
+      "cnameChain": [
+        "mobile.events.data.trafficmanager.net",
+        "onedscolprdcus60.centralus.cloudapp.azure.com"
+      ],
+      "firstSeen": "2026-12-15T03:46:00.479297Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
+      "reason": "Covered by a DNS-observed official FQDN"
     },
     {
       "ip": "4.150.223.107",
@@ -451,14 +469,59 @@
       "covered": true,
       "edl": "microsoft-intune-windows-ipv4.txt",
       "source": "Microsoft Intune consolidated IP Subnets and official FQDN DNS",
+      "fqdn": "browser.events.data.microsoft.com",
+      "cname_chain": [
+        "browser.events.data.trafficmanager.net",
+        "onedscolprdcus67.centralus.cloudapp.azure.com"
+      ],
+      "first_seen": "2026-12-15T03:46:00.479297Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
+      "observation_sources": [
+        "google-doh-ecs:82.66.0.0/0"
+      ],
+      "source_documentation": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "officialSource": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "allEdls": [
+        "microsoft-defender-ipv4.txt",
+        "microsoft-intune-windows-ipv4.txt"
+      ],
+      "allFqdns": [
+        "browser.events.data.microsoft.com",
+        "mobile.events.data.microsoft.com",
+        "us-mobile.events.data.microsoft.com",
+        "v10.events.data.microsoft.com"
+      ],
+      "targetEdl": "microsoft-intune-windows-ipv4.txt",
+      "officialFqdn": "browser.events.data.microsoft.com",
+      "cnameChain": [
+        "browser.events.data.trafficmanager.net",
+        "onedscolprdcus67.centralus.cloudapp.azure.com"
+      ],
+      "firstSeen": "2026-12-15T03:46:00.479297Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
+      "reason": "Covered by a DNS-observed official FQDN"
+    },
+    {
+      "ip": "4.150.223.112",
+      "sourcePalo": null,
+      "paloSource": null,
+      "owner": "Microsoft/Azure",
+      "suspectedService": "Microsoft telemetry / events.data.microsoft.com",
+      "verified": true,
+      "category": "COVERED_OFFICIAL",
+      "confidence": "high",
+      "covered": true,
+      "edl": "microsoft-intune-windows-ipv4.txt",
+      "source": "Microsoft Intune consolidated IP Subnets and official FQDN DNS",
       "fqdn": "us-mobile.events.data.microsoft.com",
       "cname_chain": [
         "us.events.data.trafficmanager.net",
-        "onedscolprdcus67.centralus.cloudapp.azure.com"
+        "onedscolprdcus54.centralus.cloudapp.azure.com"
       ],
-      "first_seen": "2026-12-14T15:43:16.858292Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "first_seen": "2026-12-15T03:46:00.479297Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
+        "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0"
       ],
       "source_documentation": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
@@ -471,37 +534,11 @@
       "officialFqdn": "us-mobile.events.data.microsoft.com",
       "cnameChain": [
         "us.events.data.trafficmanager.net",
-        "onedscolprdcus67.centralus.cloudapp.azure.com"
+        "onedscolprdcus54.centralus.cloudapp.azure.com"
       ],
-      "firstSeen": "2026-12-14T15:43:16.858292Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "firstSeen": "2026-12-15T03:46:00.479297Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
-    },
-    {
-      "ip": "4.150.223.112",
-      "sourcePalo": null,
-      "paloSource": null,
-      "owner": "Microsoft/Azure",
-      "suspectedService": "Microsoft telemetry / events.data.microsoft.com",
-      "verified": false,
-      "category": "OWNER_ONLY_UNATTRIBUTED",
-      "confidence": "low",
-      "covered": false,
-      "edl": null,
-      "targetEdl": null,
-      "source": null,
-      "fqdn": null,
-      "officialFqdn": null,
-      "cname_chain": [],
-      "cnameChain": [],
-      "first_seen": null,
-      "firstSeen": null,
-      "last_seen": null,
-      "lastSeen": null,
-      "observation_sources": [],
-      "source_documentation": null,
-      "officialSource": null,
-      "reason": "Probable Microsoft telemetry address not returned during the current or rolling 24-hour DNS window by an authorized *.events.data.microsoft.com target"
     },
     {
       "ip": "4.150.223.115",
@@ -530,6 +567,7 @@
       "officialSource": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
       "allFqdns": [
         "browser.events.data.microsoft.com",
+        "self.events.data.microsoft.com",
         "v10c.events.data.microsoft.com"
       ],
       "targetEdl": "microsoft-intune-windows-ipv4.txt",
@@ -571,6 +609,7 @@
         "events.data.microsoft.com",
         "functional.events.data.microsoft.com",
         "us-mobile.events.data.microsoft.com",
+        "us-v20.events.data.microsoft.com",
         "v10.events.data.microsoft.com",
         "v10c.events.data.microsoft.com",
         "v20.events.data.microsoft.com"
@@ -729,12 +768,14 @@
       "fqdn": "config.edge.skype.com",
       "cname_chain": [
         "config.edge.skype.com.trafficmanager.net",
+        "mira.config.skype.com",
+        "atm.teams.mira.tm.svc.cloud.microsoft",
         "ln-0007.config.skype.com",
         "config-edge-skype.ln-0007.ln-msedge.net",
         "ln-0007.ln-msedge.net"
       ],
       "first_seen": "2026-08-22T13:24:45.428787Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0",
@@ -746,12 +787,14 @@
       "officialFqdn": "config.edge.skype.com",
       "cnameChain": [
         "config.edge.skype.com.trafficmanager.net",
+        "mira.config.skype.com",
+        "atm.teams.mira.tm.svc.cloud.microsoft",
         "ln-0007.config.skype.com",
         "config-edge-skype.ln-0007.ln-msedge.net",
         "ln-0007.ln-msedge.net"
       ],
       "firstSeen": "2026-08-22T13:24:45.428787Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -766,30 +809,33 @@
       "covered": true,
       "edl": "microsoft-intune-windows-ipv4.txt",
       "source": "Microsoft Intune consolidated IP Subnets and official FQDN DNS",
-      "fqdn": "mobile.events.data.microsoft.com",
+      "fqdn": "events.data.microsoft.com",
       "cname_chain": [
-        "mobile.events.data.trafficmanager.net",
+        "global.asimov.events.data.trafficmanager.net",
         "onedscolprdcus66.centralus.cloudapp.azure.com"
       ],
-      "first_seen": "2026-12-14T15:43:16.858292Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "first_seen": "2026-12-15T03:46:00.479297Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
-        "google-doh-ecs:82.64.0.0/0"
+        "google-doh-ecs:82.66.0.0/0"
       ],
       "source_documentation": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
       "officialSource": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
       "allFqdns": [
+        "events.data.microsoft.com",
+        "functional.events.data.microsoft.com",
         "mobile.events.data.microsoft.com",
-        "us-v20.events.data.microsoft.com"
+        "us-v20.events.data.microsoft.com",
+        "v10c.events.data.microsoft.com"
       ],
       "targetEdl": "microsoft-intune-windows-ipv4.txt",
-      "officialFqdn": "mobile.events.data.microsoft.com",
+      "officialFqdn": "events.data.microsoft.com",
       "cnameChain": [
-        "mobile.events.data.trafficmanager.net",
+        "global.asimov.events.data.trafficmanager.net",
         "onedscolprdcus66.centralus.cloudapp.azure.com"
       ],
-      "firstSeen": "2026-12-14T15:43:16.858292Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "firstSeen": "2026-12-15T03:46:00.479297Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -859,7 +905,7 @@
       "fqdn": "array504.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T12:53:50.517453Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "previous-published-dns-snapshot",
         "system-resolver"
@@ -870,7 +916,7 @@
       "officialFqdn": "array504.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T12:53:50.517453Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -888,7 +934,7 @@
       "fqdn": "array508.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T12:53:50.517453Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "previous-published-dns-snapshot",
         "system-resolver"
@@ -899,7 +945,7 @@
       "officialFqdn": "array508.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T12:53:50.517453Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -917,7 +963,7 @@
       "fqdn": "array516.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T12:53:50.517453Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "previous-published-dns-snapshot",
         "system-resolver"
@@ -928,7 +974,7 @@
       "officialFqdn": "array516.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T12:53:50.517453Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -972,7 +1018,7 @@
       "fqdn": "array808.prod.do.dsp.mp.microsoft.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T12:53:50.517453Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "previous-published-dns-snapshot",
         "system-resolver"
@@ -983,7 +1029,7 @@
       "officialFqdn": "array808.prod.do.dsp.mp.microsoft.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T12:53:50.517453Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1081,7 +1127,7 @@
         "tokenghubeus21.actions.githubusercontent.com"
       ],
       "first_seen": "2026-08-22T09:29:05.060917Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "system-resolver"
       ],
@@ -1093,7 +1139,7 @@
         "tokenghubeus21.actions.githubusercontent.com"
       ],
       "firstSeen": "2026-08-22T09:29:05.060917Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1114,7 +1160,7 @@
         "settings-prod-neu-2-tagged.northeurope.cloudapp.azure.com"
       ],
       "first_seen": "2026-08-22T13:24:45.428787Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/14",
         "google-doh-ecs:82.66.0.0/14"
@@ -1132,7 +1178,7 @@
         "settings-prod-neu-2-tagged.northeurope.cloudapp.azure.com"
       ],
       "firstSeen": "2026-08-22T13:24:45.428787Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1153,7 +1199,7 @@
         "settings-prod-neu-3-tagged.northeurope.cloudapp.azure.com"
       ],
       "first_seen": "2026-08-22T13:24:45.428787Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/14",
         "google-doh-ecs:82.66.0.0/14"
@@ -1171,7 +1217,7 @@
         "settings-prod-neu-3-tagged.northeurope.cloudapp.azure.com"
       ],
       "firstSeen": "2026-08-22T13:24:45.428787Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1269,7 +1315,7 @@
         "glb-c0e95bd587389a.github.com"
       ],
       "first_seen": "2026-08-22T09:29:05.060917Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "system-resolver"
       ],
@@ -1287,7 +1333,7 @@
         "glb-c0e95bd587389a.github.com"
       ],
       "firstSeen": "2026-08-22T09:29:05.060917Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1400,7 +1446,7 @@
         "b-0004.b-msedge.net"
       ],
       "first_seen": "2026-08-22T12:30:28.378421Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "system-resolver"
       ],
@@ -1414,7 +1460,7 @@
         "b-0004.b-msedge.net"
       ],
       "firstSeen": "2026-08-22T12:30:28.378421Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -1565,7 +1611,7 @@
         "ax-0002.ax-msedge.net"
       ],
       "first_seen": "2026-08-22T12:53:50.517453Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "previous-published-dns-snapshot",
         "system-resolver"
@@ -1579,7 +1625,7 @@
         "ax-0002.ax-msedge.net"
       ],
       "firstSeen": "2026-08-22T12:53:50.517453Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -2247,7 +2293,7 @@
       "fqdn": "apple-relay.fastly-edge.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0"
@@ -2258,7 +2304,7 @@
       "officialFqdn": "apple-relay.fastly-edge.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -2276,7 +2322,7 @@
       "fqdn": "apple-relay.fastly-edge.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/0",
         "google-doh-ecs:82.66.0.0/0"
@@ -2287,7 +2333,7 @@
       "officialFqdn": "apple-relay.fastly-edge.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -2331,7 +2377,7 @@
       "fqdn": "apple-relay.cloudflare.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/24",
         "google-doh-ecs:82.66.0.0/24",
@@ -2343,7 +2389,7 @@
       "officialFqdn": "apple-relay.cloudflare.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
@@ -2361,7 +2407,7 @@
       "fqdn": "apple-relay.cloudflare.com",
       "cname_chain": [],
       "first_seen": "2026-08-22T16:23:03.020175Z",
-      "last_seen": "2026-12-14T15:43:16.858292Z",
+      "last_seen": "2026-12-15T03:46:00.479297Z",
       "observation_sources": [
         "google-doh-ecs:82.64.0.0/24",
         "google-doh-ecs:82.66.0.0/24",
@@ -2373,7 +2419,7 @@
       "officialFqdn": "apple-relay.cloudflare.com",
       "cnameChain": [],
       "firstSeen": "2026-08-22T16:23:03.020175Z",
-      "lastSeen": "2026-12-14T15:43:16.858292Z",
+      "lastSeen": "2026-12-15T03:46:00.479297Z",
       "reason": "Covered by a DNS-observed official FQDN"
     },
     {
