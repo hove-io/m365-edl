@@ -1,6 +1,6 @@
 {
   "crossChecks": {
-    "allOfficialUniqueIpNetworks": 1324,
+    "allOfficialUniqueIpNetworks": 1338,
     "jsonEqualsPlaintext": true,
     "outputEqualsJsonConnectorIpv4Selection": true,
     "visiblePageConnectorSectionValidated": true,
@@ -12,25 +12,25 @@
     "invalidOrNonPublicNetworkRejected": true,
     "maximumCountVariation": "50%"
   },
-  "generatedAt": "2026-12-15T05:47:27Z",
+  "generatedAt": "2026-12-16T05:45:21Z",
   "output": {
-    "entries": 1093,
+    "entries": 1098,
     "file": "zscaler/zpa/zpa_ipv4.txt",
     "ipVersion": 4,
-    "sha256": "a0f550f79b9c9485418b21929c541dad404c021890bff9f7f90e1bc011528037",
+    "sha256": "4007ccb82dc36fa910a86f684c8618590f0c5406ee5d97bb60f424634e4e1af5",
     "type": "Palo Alto IP List"
   },
   "schemaVersion": 1,
   "scope": "Zscaler ZPA Public Service Edges for App Connectors",
   "selection": {
     "cloudName": "private.zscaler.com",
-    "duplicateEntriesRemoved": 5,
-    "excludedValidIPv6Entries": 224,
+    "duplicateEntriesRemoved": 7,
+    "excludedValidIPv6Entries": 235,
     "port": 443,
     "protocol": "TCP/UDP",
-    "rawEntries": 1321,
+    "rawEntries": 1337,
     "requiredDomain": "*.private.zscaler.com",
-    "selectedRows": 46,
+    "selectedRows": 47,
     "source": "Connector, Private Service Edge, Zscaler Client Connector"
   },
   "source": {
@@ -40,9 +40,9 @@
     "pageData": "https://config.zscaler.com/api/getpagedata/private.zscaler.com/all/zpa?site=config.zscaler.com",
     "plaintext": "https://config.zscaler.com/api/private.zscaler.com/zpa/plaintext",
     "sha256": {
-      "json": "22f0242e9684f96cac0ab108caf94cd0378ac00141adb29cad1f02fcaf546165",
-      "pageData": "0e0fb6f931ac9e2fa83c82525921bcc5d9b09fb490e0f551836b8872a3dad6bf",
-      "plaintext": "37b959c8d1574ac4a798d234404d79c599841b630278b835bc2eefd592ad1b2d"
+      "json": "3f5be7eec3c1f05622c45e3c1c57972fa0f08b9d31ad7e6e214641d9648968ca",
+      "pageData": "5dd99dafc6e6f7ebdd033874263796abe2fedde7d6922dd0b6d1cf7a6b1057f2",
+      "plaintext": "a15cfddd8cd016a22b8053a8a92c76d930db0579d246fb06c5be72ef757cd09d"
     }
   }
 }
