@@ -12,7 +12,7 @@
     "invalidOrNonPublicNetworkRejected": true,
     "maximumCountVariation": "50%"
   },
-  "generatedAt": "2026-12-16T05:45:21Z",
+  "generatedAt": "2026-12-17T05:45:06Z",
   "output": {
     "entries": 1098,
     "file": "zscaler/zpa/zpa_ipv4.txt",
@@ -24,11 +24,11 @@
   "scope": "Zscaler ZPA Public Service Edges for App Connectors",
   "selection": {
     "cloudName": "private.zscaler.com",
-    "duplicateEntriesRemoved": 7,
-    "excludedValidIPv6Entries": 235,
+    "duplicateEntriesRemoved": 5,
+    "excludedValidIPv6Entries": 233,
     "port": 443,
     "protocol": "TCP/UDP",
-    "rawEntries": 1337,
+    "rawEntries": 1335,
     "requiredDomain": "*.private.zscaler.com",
     "selectedRows": 47,
     "source": "Connector, Private Service Edge, Zscaler Client Connector"
@@ -40,7 +40,7 @@
     "pageData": "https://config.zscaler.com/api/getpagedata/private.zscaler.com/all/zpa?site=config.zscaler.com",
     "plaintext": "https://config.zscaler.com/api/private.zscaler.com/zpa/plaintext",
     "sha256": {
-      "json": "3f5be7eec3c1f05622c45e3c1c57972fa0f08b9d31ad7e6e214641d9648968ca",
+      "json": "598c4aaebd510a5cfa51ca07520c57a9decbc8d7b8f9dbef585abd4630e1681e",
       "pageData": "5dd99dafc6e6f7ebdd033874263796abe2fedde7d6922dd0b6d1cf7a6b1057f2",
       "plaintext": "a15cfddd8cd016a22b8053a8a92c76d930db0579d246fb06c5be72ef757cd09d"
     }
